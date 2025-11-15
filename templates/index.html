@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %} Home | MyTodo {% endblock %}
+
+{% block home_active %}active{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<header class="bg-light py-5">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold">Welcome to Bootstrap 5</h1>
+        <p class="lead">A simple starter template for your project landing page</p>
+        <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+    </div>
+</header>
+
+<!-- Content -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="p-4 border rounded">
+                    <h4>Feature One</h4>
+                    <p>Brief description of what this feature offers.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 border rounded">
+                    <h4>Feature Two</h4>
+                    <p>Brief description of what this feature offers.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 border rounded">
+                    <h4>Feature Three</h4>
+                    <p>Brief description of what this feature offers.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

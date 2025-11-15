@@ -1,0 +1,9 @@
+py -m pip install virtualenv
+
+py -m virtualenv env
+
+pip install flask-sqlalchemy
+
+from app import db, app
+with app.app_context():
+    db.create_all()

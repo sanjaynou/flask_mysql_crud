@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Add Todo{% endblock %}
+{% block todo_active %}active{% endblock %}
+
+{% block content %}
+
+<form method="post" action="/add">
+    <div class="container d-flex justify-content-center">
+        <div class="card p-4 shadow" style="max-width: 500px; width: 100%;">
+
+            <h4 class="mb-4 text-center">Add a Todo</h4>
+
+            <div class="mb-3">
+                <label for="todoTitle" class="form-label">Todo Title</label>
+                <input type="text" class="form-control" name="title" id="todoTitle" placeholder="Enter Title" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="todoDesciption" class="form-label">Todo Description</label>
+                <textarea class="form-control" name="desc" id="todoDesciption" rows="4" required></textarea>
+            </div>
+
+            <div class="d-flex gap-2 justify-content-center">
+                <a href="/list" class="btn btn-secondary btn-sm w-50">
+                    <i class="fa-solid fa-arrow-left me-1"></i> Back
+                </a>
+
+                <button type="submit" class="btn btn-success btn-sm w-50">
+                    <i class="fa-solid fa-check me-1"></i> Add
+                </button>
+            </div>
+
+        </div>
+    </div>
+</form>
+
+{% endblock %}
