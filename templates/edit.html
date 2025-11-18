@@ -4,7 +4,7 @@
 {% block todo_active %}active{% endblock %}
 
 {% block content %}
-<form method="post" action="/update/{{todo.id}}">
+<form method="post" action="/update/{{todo.id}}" class="needs-validation" novalidate>
     <div class="container d-flex justify-content-center">
         <div class="card p-4 shadow" style="max-width: 500px; width: 100%;">
 
@@ -13,12 +13,18 @@
             <div class="mb-3">
                 <label for="todoTitle" class="form-label">Todo Title</label>
                 <input type="text" class="form-control" value="{{todo.title}}" name="title" id="todoTitle"
-                    placeholder="Enter Title">
+                    placeholder="Enter Title" required>
+                <div class="invalid-feedback">
+                    Please enter a todo title.
+                </div>
             </div>
 
             <div class="mb-3">
                 <label for="todoDesciption" class="form-label">Todo Description</label>
-                <textarea class="form-control" name="desc" id="todoDesciption" rows="4">{{todo.desc}}</textarea>
+                <textarea class="form-control" name="desc" id="todoDesciption" rows="4" required>{{todo.desc}}</textarea>
+                <div class="invalid-feedback">
+                    Description cannot be empty.
+                </div>
             </div>
 
             <div class="d-flex gap-2 justify-content-center">
@@ -34,4 +40,5 @@
         </div>
     </div>
 </form>
+
 {% endblock %}

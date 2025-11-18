@@ -7,42 +7,53 @@
 {% block content %}
 
 <!-- Hero Section -->
-<header class="bg-light py-5">
+<header class="bg-primary text-white py-5">
     <div class="container text-center">
-        <h1 class="display-4 fw-bold">Welcome to Bootstrap 5</h1>
-        <p class="lead">A simple starter template for your project landing page</p>
-        <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+        <h1 class="display-4 fw-bold">Todo List App</h1>
+        <p class="lead">Organize your tasks, stay productive, and never miss anything!</p>
+        <a href="/add" class="btn btn-light btn-lg">➕ Add New Task</a>
     </div>
 </header>
 
-<!-- Content -->
+<!-- Features / Content Section -->
 <section class="py-5">
     <div class="container">
+        <h2 class="text-center mb-4 fw-bold">Why Use This App?</h2>
+
         <div class="row g-4">
 
             <div class="col-md-4">
-                <div class="p-4 border rounded">
-                    <h4>Feature One</h4>
-                    <p>Brief description of what this feature offers.</p>
+                <div class="p-4 border rounded shadow-sm bg-white">
+                    <h4 class="fw-semibold">✔ Simple & Fast</h4>
+                    <p>Easily add, edit, and delete tasks in just a few clicks.</p>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="p-4 border rounded">
-                    <h4>Feature Two</h4>
-                    <p>Brief description of what this feature offers.</p>
+                <div class="p-4 border rounded shadow-sm bg-white">
+                    <h4 class="fw-semibold">📅 Smart Tracking</h4>
+                    <p>Stay organized with timestamps and completion tracking.</p>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="p-4 border rounded">
-                    <h4>Feature Three</h4>
-                    <p>Brief description of what this feature offers.</p>
+                <div class="p-4 border rounded shadow-sm bg-white">
+                    <h4 class="fw-semibold">💾 Persistent Storage</h4>
+                    <p>Your tasks are saved securely in the database — fully protected.</p>
                 </div>
             </div>
 
         </div>
     </div>
 </section>
+
+<!-- CTA Section -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h3 class="mb-3 fw-bold">Ready to Get Things Done?</h3>
+        <a href="/list" class="btn btn-success btn-lg">📋 View Todo List</a>
+    </div>
+</section>
+
 
 {% endblock %}
